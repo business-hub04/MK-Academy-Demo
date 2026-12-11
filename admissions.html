@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 Admissions | Mamello Ke Katlego Academy</title>
+  <link rel="stylesheet" href="admissions.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Top Info Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>📞 060 138 5872 &nbsp;|&nbsp; 📍 989 Moagi Rd, Vosloorus</span>
+      <span class="badge-2027">Now Registering for 2027</span>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🌟</span>
+        <div>
+          <strong>MAMELLO KE KATLEGO</strong>
+          <small>Academy • Preschool & ECD</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle" aria-label="Toggle Menu" onclick="toggleMenu()">☰</button>
+
+      <nav id="nav-menu" class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="programs.html">Our Programs</a>
+        <a href="admissions.html" class="active-link">2027 Admissions</a>
+        <a href="gallery.html">Gallery & Contact</a>
+        <a href="admissions.html" class="btn btn-primary btn-sm">Enroll for 2027</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <span class="hero-tag">2027 Academic Year • Ages 0 to 6</span>
+      <h1>2027 Admissions & Enrollment</h1>
+      <p>Secure your child’s spot early at Mamello Ke Katlego Academy in Vosloorus.</p>
+    </div>
+  </section>
+
+  <!-- How to Enroll Steps -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>How to Enroll for 2027</h2>
+        <p>A simple, supportive process from your first inquiry to your child’s first day.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <h3>Submit an Inquiry</h3>
+          <p>Complete the form below or message us on WhatsApp with your child’s age group to request the 2027 fee sheet and space availability.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <h3>Visit & Tour the Academy</h3>
+          <p>Book a weekday visit at 989 Moagi Rd to meet Principal Tebogo Makgoke, view the classrooms, and ask questions.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <h3>Submit Documents</h3>
+          <p>Bring your child’s supporting documents and complete the registration form to reserve your child’s 2027 place.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">04</span>
+          <h3>Welcome to 2027</h3>
+          <p>Receive orientation details, meal/routine guidelines, and get ready for a joyful start to the school year.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Required Documents & Fee Info -->
+  <section class="section section-alt">
+    <div class="container docs-grid">
+      <div class="info-panel">
+        <h2>What You’ll Need for Registration</h2>
+        <p>Having these ready helps us finalize your child’s 2027 enrollment smoothly and keep records compliant for ECD standards:</p>
+        <ul class="checklist">
+          <li>✔ Copy of Child’s Unabridged Birth Certificate</li>
+          <li>✔ Copy of Child’s Clinic / Road-to-Health Card (immunizations)</li>
+          <li>✔ Certified ID Copy of Parent / Legal Guardian</li>
+          <li>✔ Emergency Contact Details & Any Medical / Allergy Notes</li>
+        </ul>
+      </div>
+
+      <div class="info-panel fee-panel">
+        <span class="age-badge">2027 Fee Structure</span>
+        <h3>Transparent & Family-Friendly Fees</h3>
+        <p>Monthly fees vary slightly by age group (Infant Nursery, Toddler Discovery, and Pre-Grade R / Grade R) and include structured learning and care.</p>
+        <p class="fee-note">Want the latest 2027 fee breakdown and registration deposit details sent straight to your phone?</p>
+        <a href="https://wa.me/27601385872?text=Good%20day%20Mamello%20Ke%20Katlego%20Academy%2C%20please%20send%20me%20the%202027%20fee%20structure%20and%20registration%20details." 
+           class="btn btn-primary" target="_blank" rel="noopener">
+          Request 2027 Fee Sheet on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2027 Enrollment & Tour Form -->
+  <section id="enroll-form" class="section">
+    <div class="container admissions-wrapper">
+      <div class="admissions-info">
+        <h2>Start Your 2027 Application or Tour</h2>
+        <p>Fill in your details and your message will open directly in WhatsApp pre-filled so the academy can respond quickly.</p>
+        <ul class="checklist">
+          <li>✔ Operating Hours: Mon – Fri, 06:00 AM – 05:00 PM</li>
+          <li>✔ Address: 989 Moagi Rd, Vosloorus, 1475</li>
+          <li>✔ Direct Line / WhatsApp: 060 138 5872</li>
+        </ul>
+      </div>
+
+      <form class="inquiry-form" onsubmit="sendAdmissionsWhatsApp(event)">
+        <h3>2027 Enrollment / Tour Form</h3>
+        <label>Parent / Guardian Full Name
+          <input type="text" id="parentName" required placeholder="e.g. Lerato Khumalo" />
+        </label>
+        <label>Phone / WhatsApp Number
+          <input type="tel" id="parentPhone" required placeholder="e.g. 073 456 7890" />
+        </label>
+        <label>Child’s Name & Age in 2027
+          <input type="text" id="childDetails" required placeholder="e.g. Katlego (3 years)" />
+        </label>
+        <label>Age Group Program
+          <select id="ageGroup" required>
+            <option value="">Select age group...</option>
+            <option value="3 - 18 Months (Tiny Explorers)">3 – 18 Months (Tiny Explorers)</option>
+            <option value="18 Months - 3 Years (Little Builders)">18 Months – 3 Years (Little Builders)</option>
+            <option value="4 - 6 Years (Future Leaders / Grade R)">4 – 6 Years (Future Leaders / Grade R)</option>
+          </select>
+        </label>
+        <label>Purpose of Inquiry
+          <select id="purpose">
+            <option value="2027 Enrollment & Fee Structure">2027 Enrollment & Fee Structure</option>
+            <option value="Book a School Tour">Book a School Tour</option>
+            <option value="General Question">General Question</option>
+          </select>
+        </label>
+        <label>Additional Notes (Optional)
+          <textarea id="notes" rows="3" placeholder="Preferred tour day/time or questions..."></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary btn-full">Send via WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Mamello Ke Katlego Academy</h4>
+        <p>Nurturing Curious Minds, Shaping Brighter Futures in Vosloorus.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="index.html" class="footer-link">Home</a></p>
+        <p><a href="about.html" class="footer-link">About Us</a></p>
+        <p><a href="programs.html" class="footer-link">Our Programs</a></p>
+        <p><a href="admissions.html" class="footer-link">2027 Admissions</a></p>
+      </div>
+      <div>
+        <h4>Visit & Contact</h4>
+        <p>989 Moagi Rd, Vosloorus, 1475</p>
+        <p>Mon – Fri: 06:00 – 17:00</p>
+        <p>Phone / WhatsApp: 060 138 5872</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2027 Mamello Ke Katlego Academy. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/27601385872?text=Good%20day%2C%20I%20would%20like%20to%20enquire%20about%202027%20admissions%20at%20Mamello%20Ke%20Katlego%20Academy." 
+     class="whatsapp-float" target="_blank" rel="noopener">
+    💬 Chat on WhatsApp
+  </a>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav-menu').classList.toggle('active');
+    }
+
+    function sendAdmissionsWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('parentName').value.trim();
+      const phone = document.getElementById('parentPhone').value.trim();
+      const child = document.getElementById('childDetails').value.trim();
+      const group = document.getElementById('ageGroup').value;
+      const purpose = document.getElementById('purpose').value;
+      const notes = document.getElementById('notes').value.trim();
+
+      let text = `Good day Mamello Ke Katlego Academy,%0A%0A` +
+                 `*2027 Admissions Inquiry*%0A` +
+                 `Parent/Guardian: ${encodeURIComponent(name)}%0A` +
+                 `Contact: ${encodeURIComponent(phone)}%0A` +
+                 `Child & Age: ${encodeURIComponent(child)}%0A` +
+                 `Program: ${encodeURIComponent(group)}%0A` +
+                 `Request: ${encodeURIComponent(purpose)}`;
+
+      if (notes) {
+        text += `%0ANotes: ${encodeURIComponent(notes)}`;
+      }
+
+      window.open(`https://wa.me/27601385872?text=${text}`, '_blank');
+    }
+  </script>
+</body>
+</html>
